@@ -43,7 +43,7 @@ namespace cbschuld;
  */
 class Browser
 {
-    private $_agent = '';
+    protected $_agent = '';
     private $_browser_name = '';
     private $_version = '';
     private $_platform = '';
@@ -245,7 +245,7 @@ class Browser
      * Set the version of the browser
      * @param string $version The version of the Browser
      */
-    public function setVersion($version): void
+    public function setVersion($version)
     {
         $this->_version = preg_replace('/[^0-9,.,a-z,A-Z-]/', '', $version);
     }
@@ -256,7 +256,7 @@ class Browser
      * @param string $operator The comparison operator (>=, >, <, <=, ==, !=)
      * @return bool Result of the version comparison
      */
-    public function compareVersion(string $version, string $operator = '>='): bool
+    public function compareVersion($version, $operator = '>=')
     {
         return version_compare($this->_version, $version, $operator);
     }
@@ -917,7 +917,7 @@ class Browser
      * Determine if the browser is Edge or not
      * @return boolean True if the browser is Edge otherwise false
      */
-    protected function checkBrowserEdge(): bool
+    protected function checkBrowserEdge()
     {
         // Check for various Edge patterns: Edge/, Edg/, EdgA/, EdgiOS/
         $edgePatterns = ['Edge/', 'Edg/', 'EdgA/', 'EdgiOS/'];

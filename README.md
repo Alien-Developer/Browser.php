@@ -1,3 +1,9 @@
+> **PHP 5.6 compatibility branch** based on cbschuld/browser.php v2.0.0.
+> For direct use, keep the directory structure and include the root Browser.php.
+> For Composer, add https://github.com/Alien-Developer/Browser.php as a VCS repository
+> and require cbschuld/browser.php at dev-php56. Run `php tests/php56.php` on PHP 5.6.
+> The upstream PHPUnit development suite requires a newer PHP runtime.
+
 # cbschuld/browser.php
 
 [![Tests](https://github.com/cbschuld/Browser.php/actions/workflows/tests.yml/badge.svg)](https://github.com/cbschuld/Browser.php/actions/workflows/tests.yml)
